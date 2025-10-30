@@ -69,7 +69,7 @@
                     <a class="dropdown-item" href="javascript:void(0);"><i
                             class="ri-lock-unlock-line align-middle mr-1"></i> Change Password</a>
 
-                    <a class="dropdown-item text-danger" href="#"><i
+                    <a class="dropdown-item text-danger" href="#" wire:click="logout"><i
                             class="ri-shut-down-line align-middle mr-1 text-danger"></i> Logout</a>
 
 

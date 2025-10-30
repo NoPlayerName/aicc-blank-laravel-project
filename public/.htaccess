@@ -4,6 +4,7 @@
     </IfModule>
 
     RewriteEngine On
+    RewriteBase /blank-project/
 
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
