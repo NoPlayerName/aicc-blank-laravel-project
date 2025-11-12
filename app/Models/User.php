@@ -51,7 +51,13 @@ class User extends Authenticatable
     public function menus()
     {
         return $this->belongsToMany(Menu::class, 'tb_user_permissions', 'user_id', 'menu_id')
-            ->wherePivot('can_access', 1)
+            ->wherePivot('can_access', true)
             ->where('apps_group', 'FG-MS');
+    }
+
+    public function hasAccess($id, $permission = 'can_access')
+    {
+        $query = $this->userPermission();
+        return $query->where('menu_id', $id)->where($permission, true)->exists();
     }
 }
